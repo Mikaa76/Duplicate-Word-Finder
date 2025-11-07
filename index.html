@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="dark" />
+  <title>Dupe word finder</title>
+  <link rel="stylesheet" href="my.css" />
+</head>
+<body>
+  <div class="header">
+    Dupes finder
+  </div>
+
+  <div class="ctrl_p">
+    <div id="options">
+      <label class="pure-material-slider">
+        <input id="length" type="range" min="1" max="10" value="4" aria-label="Minimum Word Length" />
+        <span>Minimum Word Length: <output for="length">4</output></span>
+      </label>
+    </div>
+  </div>
+
+  <div class="ctrl_p" role="status" aria-live="polite">
+    <div>Total Characters: <span id="ch_count">0</span></div>
+    <div>Total Words: <span id="wrd_count">0</span></div>
+    <div>Total Sentences: <span id="sen_count">0</span></div>
+  </div>
+
+  <div class="main">
+    <div class="textarea">
+      <textarea id="txtarea" class="txtarea">The man the n m</textarea>
+      <div id="highlights" aria-hidden="true"></div>
+    </div>
+
+    <div class="side_p">
+      <div class="word"><p><span>5</span>Word</p></div>
+    </div>
+  </div>
+
+  <script type="module" src="my.js"></script>
+</body>
+</html>
